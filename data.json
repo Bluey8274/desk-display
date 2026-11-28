@@ -1,0 +1,27 @@
+{
+ "m": {
+  "audusd": {
+   "v": 0.66685,
+   "c": null
+  },
+  "btc": {
+   "v": 89564,
+   "c": -3.3630036026414873
+  },
+  "eth": {
+   "v": 2486.69,
+   "c": -4.380229184728942
+  }
+ },
+ "news": [
+  "Live: First numbers trickle in as Victorian Labor braces for electoral wipeout",
+  "'Antichrist' tradie breaks cult's 27-year code of silence",
+  "Workers losing their jobs to AI say they're also addicted to using it",
+  "Live: Matildas take on Colombia in Canberra",
+  "'Extreme gratuitous violence': The alleged attack that marred schoolies",
+  "The mothers who have battled and recovered from postpartum psychosis",
+  "Grace Tame says business chairman said she was 'looking to be raped again'",
+  "Israeli air strike on Doctors Without Borders Gaza office kills two"
+ ],
+ "updated": "2026-11-28T08:28:54.349992+00:00"
+}
