@@ -4,33 +4,33 @@
 <title>Desk Display</title>
 <style>
 :root{--bg:#0e1626;--fg:#f4efe6;--mut:#8fa1bd;--line:#26344f;--up:#6fd38b;--dn:#ff8a7a;--ac:#f2c46d}
-body.night{--bg:#000;--fg:#7d1c10;--mut:#4a130b;--line:#1c0805;--up:#6b2412;--dn:#6b2412;--ac:#7d1c10}
+body.night{--bg:#000;--fg:#b3361f;--mut:#80271a;--line:#2a0d08;--up:#a8442a;--dn:#a8442a;--ac:#b3361f}
 *{box-sizing:border-box;margin:0}
-html,body{height:100%;background:var(--bg);color:var(--fg);overflow:hidden;font-family:system-ui,sans-serif}
-#app{height:100%;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
-#t{font:300 min(25vw,17vh)/1 sans-serif-condensed,"Roboto Condensed",system-ui,sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+html,body{height:100%;background:var(--bg);color:var(--fg);overflow:hidden;font-family:sans-serif}
+#app{height:100%;padding:12px 14px;display:flex;flex-direction:column}
+#app>*{margin-bottom:8px}
+#t{font-weight:300;font-size:24vmin;line-height:1;font-family:sans-serif-condensed,sans-serif}
 #t small{font-size:.28em;margin-left:.15em;color:var(--mut)}
-#d{font-size:min(5.6vw,3.4vh);color:var(--ac);margin-top:4px}
+#d{font-size:5vmin;color:var(--ac);margin-top:4px}
 section{border-top:1px solid var(--line);padding-top:8px}
-#wx{display:flex;justify-content:space-between;align-items:center;font-size:min(4.4vw,2.6vh)}
-#wx b{font-size:min(10vw,6vh);font-weight:400}
+#wx{display:flex;justify-content:space-between;align-items:center;font-size:4vmin}
+#wx b{font-size:9vmin;font-weight:400}
 .mut{color:var(--mut)}
-#mk{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;font-size:min(4vw,2.4vh)}
+#mk{display:grid;grid-template-columns:1fr 1fr;grid-gap:4px 16px;font-size:3.8vmin}
 #mk div{display:flex;justify-content:space-between}
 .up{color:var(--up)}.dn{color:var(--dn)}
-#nw{font-size:min(3.9vw,2.3vh);line-height:1.3;overflow:hidden;flex:1;min-height:0}
+#nw{font-size:3.6vmin;line-height:1.3;overflow:hidden;flex:1;min-height:0}
 #nw p{margin-bottom:6px}
-#tm{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-button{background:none;color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:min(4vw,2.4vh)}
+button{background:none;color:var(--fg);border:1px solid var(--mut);border-radius:8px;padding:8px 12px;margin:0 6px 6px 0;font-size:3.8vmin}
 .tt{border-color:var(--ac);color:var(--ac)}
 #up{font-size:11px;color:var(--mut)}
+#dbg{position:fixed;left:0;right:0;bottom:0;background:#fff3b0;color:#900;font:12px monospace;padding:4px;display:none;z-index:9}
 body.night .more,body.gn .more{display:none}
-#ring{position:fixed;inset:0;background:#fff;color:#000;display:none;align-items:center;justify-content:center;font-size:8vw;text-align:center;animation:f 1s steps(2) infinite}
-@keyframes f{50%{background:#ffd34d}}
-@media(orientation:landscape){#app{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr;gap:8px 20px}#clk{grid-row:1/3}#nw{grid-column:2;grid-row:1/4}#t{font-size:min(20vw,30vh)}}
+#ring{position:fixed;top:0;left:0;right:0;bottom:0;background:#fff;color:#000;display:none;align-items:center;justify-content:center;font-size:8vmin;text-align:center}
+@media(orientation:landscape){#app{display:grid;grid-template-columns:1fr 1fr;grid-gap:6px 20px;grid-template-rows:auto auto auto 1fr}#app>*{margin:0}#clk{grid-column:1;grid-row:1}#wx{grid-column:1;grid-row:2}#mk{grid-column:1;grid-row:3}#tm{grid-column:1;grid-row:4}#nw{grid-column:2;grid-row:1/5}#up{grid-column:1/3}}
 </style></head><body>
 <div id="app">
- <div id="clk"><div id="t"></div><div id="d"></div></div>
+ <div id="clk"><div id="t">--:--</div><div id="d"></div></div>
  <section id="wx" class="more"></section>
  <section id="mk" class="more"></section>
  <section id="nw" class="more"></section>
@@ -38,49 +38,58 @@ body.night .more,body.gn .more{display:none}
  <div id="up" class="more"></div>
 </div>
 <div id="ring">Timer finished. Tap to stop.</div>
+<div id="dbg"></div>
 <script>
-const LAT=-36.38,LON=145.40,NIGHT=19;
-const $=i=>document.getElementById(i);
-const W={0:["☀️","Clear"],1:["🌤️","Mostly clear"],2:["⛅","Partly cloudy"],3:["☁️","Cloudy"],45:["🌫️","Fog"],48:["🌫️","Fog"],51:["🌦️","Drizzle"],53:["🌦️","Drizzle"],55:["🌦️","Drizzle"],61:["🌧️","Rain"],63:["🌧️","Rain"],65:["🌧️","Heavy rain"],80:["🌦️","Showers"],81:["🌦️","Showers"],82:["⛈️","Heavy showers"],95:["⛈️","Thunderstorm"],96:["⛈️","Thunderstorm"],99:["⛈️","Thunderstorm"]};
-let sunrise=null,gn=false,timers=[],ctx=null,beep=null;
-const pad=n=>String(n).padStart(2,"0");
-function night(){const n=new Date(),h=n.getHours()+n.getMinutes()/60,s=sunrise?sunrise.getHours()+sunrise.getMinutes()/60:6.5;return h>=NIGHT||h<s}
+var LAT=-36.38,LON=145.40,NIGHT=19,Q=location.search;
+function $(i){return document.getElementById(i)}
+window.onerror=function(m,s,l){var e=$("dbg");e.style.display="block";e.textContent="Error: "+m+" (line "+l+")"};
+var W={0:["☀️","Clear"],1:["🌤️","Mostly clear"],2:["⛅","Partly cloudy"],3:["☁️","Cloudy"],45:["🌫️","Fog"],48:["🌫️","Fog"],51:["🌦️","Drizzle"],53:["🌦️","Drizzle"],55:["🌦️","Drizzle"],61:["🌧️","Rain"],63:["🌧️","Rain"],65:["🌧️","Heavy rain"],80:["🌦️","Showers"],81:["🌦️","Showers"],82:["⛈️","Heavy showers"],95:["⛈️","Thunderstorm"],96:["⛈️","Thunderstorm"],99:["⛈️","Thunderstorm"]};
+var sunrise=null,gn=false,timers=[],ctx=null,beep=null;
+function pad(n){return ("0"+n).slice(-2)}
+function night(){
+ if(Q.indexOf("day")>-1)return false;
+ if(Q.indexOf("night")>-1)return true;
+ var n=new Date(),h=n.getHours()+n.getMinutes()/60,s=sunrise?sunrise.getHours()+sunrise.getMinutes()/60:6.5;
+ return h>=NIGHT||h<s}
 function tick(){
- const n=new Date();let h=n.getHours();const ap=h<12?"am":"pm";h=h%12||12;
+ var n=new Date(),h=n.getHours(),ap=h<12?"am":"pm";h=h%12||12;
  $("t").innerHTML=h+":"+pad(n.getMinutes())+"<small>"+ap+"</small>";
  $("d").textContent=n.toLocaleDateString("en-AU",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
  if(gn&&!night())gn=false;
- document.body.classList.toggle("night",night()||gn);
- document.body.classList.toggle("gn",gn);
+ document.body.className=(night()||gn?"night ":"")+(gn?"gn":"");
  $("gn").textContent=gn?"Wake":"Goodnight";
- const now=Date.now();
- for(const t of timers.filter(t=>t.end<=now&&!t.done)){t.done=true;ring()}
- timers=timers.filter(t=>!t.done);
- $("tl").innerHTML=timers.map((t,i)=>'<button class="tt" data-i="'+i+'">'+Math.floor((t.end-now)/60000)+":"+pad(Math.floor((t.end-now)/1000)%60)+" ✕</button>').join(" ");
+ var now=Date.now(),live=[];
+ for(var i=0;i<timers.length;i++){if(timers[i].end<=now)ring();else live.push(timers[i])}
+ timers=live;
+ $("tl").innerHTML=timers.map(function(t,i){var s=Math.floor((t.end-now)/1000);return '<button class="tt" data-i="'+i+'">'+Math.floor(s/60)+":"+pad(s%60)+" ✕</button>"}).join("");
 }
-async function loadWx(){try{
- const j=await(await fetch("https://api.open-meteo.com/v1/forecast?latitude="+LAT+"&longitude="+LON+"&current=temperature_2m,apparent_temperature,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=auto&forecast_days=1")).json();
- sunrise=new Date(j.daily.sunrise[0]);const c=j.current,d=j.daily,w=W[c.weather_code]||["🌡️","Weather"];
- $("wx").innerHTML="<div><b>"+w[0]+" "+Math.round(c.temperature_2m)+"°</b><div class=mut>"+w[1]+", feels "+Math.round(c.apparent_temperature)+"°</div></div><div style='text-align:right'>"+Math.round(d.temperature_2m_max[0])+"° / "+Math.round(d.temperature_2m_min[0])+"°<div class=mut>Rain "+(d.precipitation_probability_max[0]??"–")+"%</div><div class=mut>Sunrise "+d.sunrise[0].slice(11)+"</div></div>";
-}catch(e){}}
-function fmt(k,v){const o={maximumFractionDigits:0};return k=="audusd"?v.toFixed(4):k=="asx"?v.toLocaleString("en-AU",o):"$"+v.toLocaleString("en-AU",o)}
-async function loadData(){try{
- const j=await(await fetch("data.json?"+Date.now())).json(),L={asx:"ASX 200",gold:"Gold /oz",silver:"Silver /oz",audusd:"AUD/USD",btc:"Bitcoin",eth:"Ethereum"};
- $("mk").innerHTML=Object.keys(L).filter(k=>j.m[k]).map(k=>{const x=j.m[k],c=x.c;return"<div><span class=mut>"+L[k]+"</span><span>"+fmt(k,x.v)+(c==null?"":" <span class='"+(c>=0?"up":"dn")+"'>"+(c>=0?"▲":"▼")+Math.abs(c).toFixed(1)+"%</span>")+"</span></div>"}).join("");
- $("nw").innerHTML=j.news.slice(0,6).map(t=>"<p>"+t.replace(/</g,"&lt;")+"</p>").join("");
- const age=(Date.now()-new Date(j.updated))/36e5;
- $("up").textContent=(age>4?"Data is out of date. ":"")+"Updated "+new Date(j.updated).toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"});
-}catch(e){}}
-function ring(){$("ring").style.display="flex";if(!ctx)return;beep=setInterval(()=>{const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=880;g.gain.value=.3;o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+.25)},600)}
-$("ring").onclick=()=>{$("ring").style.display="none";clearInterval(beep)};
-$("tb").innerHTML=[1,5,10,15,30].map(m=>'<button data-m="'+m+'">'+m+" min</button>").join(" ");
-document.body.addEventListener("click",e=>{
- const b=e.target.closest("button");if(!b)return;
- if(b.dataset.m){ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();timers.push({end:Date.now()+b.dataset.m*60000})}
- if(b.dataset.i!=null)timers.splice(+b.dataset.i,1);
+function loadWx(){
+ fetch("https://api.open-meteo.com/v1/forecast?latitude="+LAT+"&longitude="+LON+"&current=temperature_2m,apparent_temperature,weather_code&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset&timezone=auto&forecast_days=1")
+ .then(function(r){return r.json()}).then(function(j){
+  sunrise=new Date(j.daily.sunrise[0]);
+  var c=j.current,d=j.daily,w=W[c.weather_code]||["🌡️","Weather"],p=d.precipitation_probability_max[0];
+  $("wx").innerHTML="<div><b>"+w[0]+" "+Math.round(c.temperature_2m)+"°</b><div class=mut>"+w[1]+", feels "+Math.round(c.apparent_temperature)+"°</div></div><div style='text-align:right'>"+Math.round(d.temperature_2m_max[0])+"° / "+Math.round(d.temperature_2m_min[0])+"°<div class=mut>Rain "+(p==null?"-":p)+"%</div><div class=mut>Sunrise "+sunrise.toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"})+"</div></div>";
+ }).catch(function(){})}
+function fmt(k,v){var o={maximumFractionDigits:0};return k=="audusd"?v.toFixed(4):k=="asx"?v.toLocaleString("en-AU",o):"$"+v.toLocaleString("en-AU",o)}
+function loadData(){
+ var L={asx:"ASX 200",gold:"Gold /oz",silver:"Silver /oz",audusd:"AUD/USD",btc:"Bitcoin",eth:"Ethereum"};
+ fetch("data.json?"+Date.now()).then(function(r){return r.json()}).then(function(j){
+  $("mk").innerHTML=Object.keys(L).filter(function(k){return j.m[k]}).map(function(k){var x=j.m[k],c=x.c;return "<div><span class=mut>"+L[k]+"</span><span>"+fmt(k,x.v)+(c==null?"":" <span class='"+(c>=0?"up":"dn")+"'>"+(c>=0?"▲":"▼")+Math.abs(c).toFixed(1)+"%</span>")+"</span></div>"}).join("");
+  $("nw").innerHTML=j.news.slice(0,6).map(function(t){return "<p>"+t.replace(/</g,"&lt;")+"</p>"}).join("");
+  var age=(Date.now()-new Date(j.updated))/36e5;
+  $("up").textContent=(age>4?"Data is out of date. ":"")+"Updated "+new Date(j.updated).toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"});
+ }).catch(function(){})}
+function ring(){$("ring").style.display="flex";if(!ctx||beep)return;beep=setInterval(function(){var o=ctx.createOscillator(),g=ctx.createGain();o.frequency.value=880;g.gain.value=.3;o.connect(g);g.connect(ctx.destination);o.start();o.stop(ctx.currentTime+.25)},600)}
+$("ring").onclick=function(){$("ring").style.display="none";clearInterval(beep);beep=null};
+$("tb").innerHTML=[1,5,10,15,30].map(function(m){return '<button data-m="'+m+'">'+m+" min</button>"}).join("");
+document.body.addEventListener("click",function(e){
+ var b=e.target.closest("button");if(!b)return;
+ if(b.getAttribute("data-m")){ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();timers.push({end:Date.now()+b.getAttribute("data-m")*60000})}
+ if(b.getAttribute("data-i")!=null)timers.splice(+b.getAttribute("data-i"),1);
  if(b.id=="gn")gn=!gn;
  tick();
 });
 tick();loadWx();loadData();
 setInterval(tick,1000);setInterval(loadWx,9e5);setInterval(loadData,6e5);
+if(Q.indexOf("debug")>-1){var e=$("dbg");e.style.display="block";e.textContent="JS is running. Mode: "+(night()?"night":"day")}
 </script></body></html>
