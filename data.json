@@ -1,35 +1,35 @@
 {
  "m": {
   "audusd": {
-   "v": 0.66108,
+   "v": 0.66494,
    "c": null
   },
   "btc": {
-   "v": 91105,
-   "c": 0.1306398812922292
+   "v": 90248,
+   "c": 0.6922928843642691
   },
   "eth": {
-   "v": 2565.37,
-   "c": 1.708124543626871
+   "v": 2505.51,
+   "c": -0.12502982449080266
   },
   "gold": {
-   "v": 5541.7953470079265,
+   "v": 5423.903010797967,
    "c": null
   },
   "silver": {
-   "v": 66.25219338052884,
+   "v": 64.93142088007941,
    "c": null
   }
  },
  "news": [
-  "Live: Greens to be Victorian opposition as depth of Labor defeat becomes clear",
-  "Live: Police give update after eight arrested in Dezi Freeman investigation",
-  "Mother and two children found dead day after father drowned",
-  "Recent attacks in Strait of Hormuz threaten a return to all-out war",
-  "Sheriff's officer stabbed during eviction in Sydney's south-west",
-  "Forced house sales a 'realistic scenario' in biggest price slump in 40 years",
-  "Human remains found by search group identified as different missing man",
-  "Discontent being driven by a stark decline in living standards"
+  "Royal family leads tributes to Michael Caine",
+  "How Dezi Freeman moved between homes and states during life on the run",
+  "Russia-linked spy software sold to Australian police",
+  "Seven charts that explain the rapid fall in Australian house prices",
+  "Live: Aboriginal flag removed as Jess Wilson prepares to dismantle Victoria's Treaty",
+  "Live: Minister defends PM amid concerns over wipeout in Victoria",
+  "Early summer heatwave sends all mainland states to 40C",
+  "Footy-loving boy prepares to have half of shrinking brain switched off"
  ],
- "updated": "2026-12-01T04:05:56.677664+00:00"
+ "updated": "2026-12-01T22:59:34.944848+00:00"
 }
