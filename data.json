@@ -1,35 +1,35 @@
 {
  "m": {
   "audusd": {
-   "v": 0.66685,
+   "v": 0.66108,
    "c": null
   },
   "btc": {
-   "v": 90053,
-   "c": 1.7652845701815911
+   "v": 91105,
+   "c": 0.1306398812922292
   },
   "eth": {
-   "v": 2505.19,
-   "c": 2.0923010099718926
+   "v": 2565.37,
+   "c": 1.708124543626871
   },
   "gold": {
-   "v": 5513.458651870736,
+   "v": 5541.7953470079265,
    "c": null
   },
   "silver": {
-   "v": 65.6969348429182,
+   "v": 66.25219338052884,
    "c": null
   }
  },
  "news": [
-  "House prices post steepest fall in at least 40 years",
-  "Government imposes new $1,500 fee for visa applicants in Australia",
-  "Telemarketers using AI bots to target super, ASIC warns",
-  "Authorities apologise after patient waits a week in emergency",
-  "Paul Mercurio went from optimism to tears as political career crashed down",
-  "One Nation Victoria projected to win first lower house seat in Lara",
-  "Indonesia's president alleges ex-police chief wants to kill him",
-  "At least 24 dead after Myanmar school bus plunges into ravine"
+  "Live: Greens to be Victorian opposition as depth of Labor defeat becomes clear",
+  "Live: Police give update after eight arrested in Dezi Freeman investigation",
+  "Mother and two children found dead day after father drowned",
+  "Recent attacks in Strait of Hormuz threaten a return to all-out war",
+  "Sheriff's officer stabbed during eviction in Sydney's south-west",
+  "Forced house sales a 'realistic scenario' in biggest price slump in 40 years",
+  "Human remains found by search group identified as different missing man",
+  "Discontent being driven by a stark decline in living standards"
  ],
- "updated": "2026-11-30T13:08:03.016499+00:00"
+ "updated": "2026-12-01T04:05:56.677664+00:00"
 }
