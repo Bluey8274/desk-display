@@ -1,35 +1,35 @@
 {
  "m": {
   "audusd": {
-   "v": 0.66494,
+   "v": 0.66252,
    "c": null
   },
   "btc": {
-   "v": 90248,
-   "c": 0.6922928843642691
+   "v": 89430,
+   "c": -1.772093206169112
   },
   "eth": {
-   "v": 2505.51,
-   "c": -0.12502982449080266
+   "v": 2506.46,
+   "c": -1.0165991221713573
   },
   "gold": {
-   "v": 5423.903010797967,
+   "v": 5516.391914206363,
    "c": null
   },
   "silver": {
-   "v": 64.93142088007941,
+   "v": 67.19797138199603,
    "c": null
   }
  },
  "news": [
-  "Royal family leads tributes to Michael Caine",
-  "How Dezi Freeman moved between homes and states during life on the run",
-  "Russia-linked spy software sold to Australian police",
-  "Seven charts that explain the rapid fall in Australian house prices",
-  "Live: Aboriginal flag removed as Jess Wilson prepares to dismantle Victoria's Treaty",
-  "Live: Minister defends PM amid concerns over wipeout in Victoria",
-  "Early summer heatwave sends all mainland states to 40C",
-  "Footy-loving boy prepares to have half of shrinking brain switched off"
+  "Energy watchdog says households can save big by fully electrifying",
+  "Man accused of harbouring Dezi Freeman tells court he is a man of the law",
+  "Economy 'feisty' in the face of five interest rate hikes ",
+  "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
+  "In this Uber, a loud buzzer is being used as a 'ride-along debt collector'",
+  "Man accused of harbouring Dezi Freeman tells court he is a man of the law",
+  "Board member loses position after Grace Tame 'raped again' remark",
+  "Glorious late strike earns Colombia draw against Matildas in Geelong"
  ],
- "updated": "2026-12-01T22:59:34.944848+00:00"
+ "updated": "2026-12-02T18:08:21.292935+00:00"
 }
