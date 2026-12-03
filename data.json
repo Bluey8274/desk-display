@@ -1,35 +1,35 @@
 {
  "m": {
   "audusd": {
-   "v": 0.66252,
+   "v": 0.66168,
    "c": null
   },
   "btc": {
-   "v": 89430,
-   "c": -1.772093206169112
+   "v": 77912,
+   "c": -13.384549620974074
   },
   "eth": {
-   "v": 2506.46,
-   "c": -1.0165991221713573
+   "v": 2377.91,
+   "c": -5.793862093482265
   },
   "gold": {
-   "v": 5516.391914206363,
+   "v": 5689.336265264175,
    "c": null
   },
   "silver": {
-   "v": 67.19797138199603,
+   "v": 70.24619000120904,
    "c": null
   }
  },
  "news": [
-  "Energy watchdog says households can save big by fully electrifying",
-  "Man accused of harbouring Dezi Freeman tells court he is a man of the law",
-  "Economy 'feisty' in the face of five interest rate hikes ",
-  "Russia strikes heart of Kyiv, damaging historic opera house and German embassy",
-  "In this Uber, a loud buzzer is being used as a 'ride-along debt collector'",
-  "Man accused of harbouring Dezi Freeman tells court he is a man of the law",
-  "Board member loses position after Grace Tame 'raped again' remark",
-  "Glorious late strike earns Colombia draw against Matildas in Geelong"
+  "See capital city temperatures live as heatwave sweeps Australia",
+  "Woolworths shoppers left empty-handed by container giveaway",
+  "To do its job properly, the upcoming 'mini-budget' will cause some pain",
+  "The recession Australia is about to have? For many it's already here",
+  "Nvidia boss accused of lying over alleged Chinese spy affair",
+  "Influencers could bypass key promise of Digital Duty of Care laws for 1 cent",
+  "NT kids in jail at record high as commissioner warns of 'horrific' conditions",
+  "Ban on gun used in Sandy Hook massacre splits US Supreme Court"
  ],
- "updated": "2026-12-02T18:08:21.292935+00:00"
+ "updated": "2026-12-03T19:51:53.041937+00:00"
 }
