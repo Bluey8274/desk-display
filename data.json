@@ -5,31 +5,31 @@
    "c": null
   },
   "btc": {
-   "v": 77912,
-   "c": -13.384549620974074
+   "v": 76901,
+   "c": -4.961692568213345
   },
   "eth": {
-   "v": 2377.91,
-   "c": -5.793862093482265
+   "v": 2359.15,
+   "c": 1.796822825631864
   },
   "gold": {
-   "v": 5689.336265264175,
+   "v": 5498.972402067464,
    "c": null
   },
   "silver": {
-   "v": 70.24619000120904,
+   "v": 65.45233043162858,
    "c": null
   }
  },
  "news": [
-  "See capital city temperatures live as heatwave sweeps Australia",
-  "Woolworths shoppers left empty-handed by container giveaway",
-  "To do its job properly, the upcoming 'mini-budget' will cause some pain",
-  "The recession Australia is about to have? For many it's already here",
-  "Nvidia boss accused of lying over alleged Chinese spy affair",
-  "Influencers could bypass key promise of Digital Duty of Care laws for 1 cent",
-  "NT kids in jail at record high as commissioner warns of 'horrific' conditions",
-  "Ban on gun used in Sandy Hook massacre splits US Supreme Court"
+  "Woolworths data breach has the potential to be largest in Australian history",
+  "Paterson dares Labor to test hate speech laws after zero charges",
+  "Breaking: Five dead in incident at Russian nuclear centre, authorities say",
+  "School bus driver fatally struck by rock in Melbourne's north",
+  "China can't buy Nvidia's best AI chips \u2014 so it rents them",
+  "Data centre boss wants rules rewritten after plan defeat ",
+  "At least 62 killed in riots in Indonesia's Papua region",
+  "Can Victoria just abandon Treaty? Here's what legal experts say"
  ],
- "updated": "2026-12-03T19:51:53.041937+00:00"
+ "updated": "2026-12-04T10:09:08.004766+00:00"
 }
