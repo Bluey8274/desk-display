@@ -1,35 +1,35 @@
 {
  "m": {
   "audusd": {
-   "v": 0.66168,
+   "v": 0.65684,
    "c": null
   },
   "btc": {
-   "v": 76901,
-   "c": -4.961692568213345
+   "v": 75167,
+   "c": -3.368141348337666
   },
   "eth": {
-   "v": 2359.15,
-   "c": 1.796822825631864
+   "v": 2365.38,
+   "c": -0.25652437982657095
   },
   "gold": {
-   "v": 5498.972402067464,
+   "v": 5761.144117288838,
    "c": null
   },
   "silver": {
-   "v": 65.45233043162858,
+   "v": 70.62906948419707,
    "c": null
   }
  },
  "news": [
-  "Woolworths data breach has the potential to be largest in Australian history",
-  "Paterson dares Labor to test hate speech laws after zero charges",
-  "Breaking: Five dead in incident at Russian nuclear centre, authorities say",
-  "School bus driver fatally struck by rock in Melbourne's north",
-  "China can't buy Nvidia's best AI chips \u2014 so it rents them",
-  "Data centre boss wants rules rewritten after plan defeat ",
-  "At least 62 killed in riots in Indonesia's Papua region",
-  "Can Victoria just abandon Treaty? Here's what legal experts say"
+  "Arrest of Dezi Freeman's alleged network shatters the enigma around fugitive",
+  "Marco Rubio dropped the Nvidia bomb then watched a White House fight erupt",
+  "Trump defends Huang after Nvidia CEO's bruising Congress grilling",
+  "A visual guide to how Woolworths misled shoppers",
+  "UK and France accuse Russia of stooping to 'new low' over 'fake' transcript",
+  "A faked phone call transcript sends Europe into diplomatic chaos",
+  "Jane Gilmore is still fixing news reports about rape, one headline at a time",
+  "Warren Buffett's extraordinary life a lesson in keeping it simple"
  ],
- "updated": "2026-12-04T10:09:08.004766+00:00"
+ "updated": "2026-12-04T19:22:09.633482+00:00"
 }
