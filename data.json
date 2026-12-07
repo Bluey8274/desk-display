@@ -5,31 +5,35 @@
    "c": null
   },
   "btc": {
-   "v": 70648,
-   "c": 4.854213792680736
+   "v": 70529,
+   "c": 7.3405049026693465
   },
   "eth": {
-   "v": 2191.12,
-   "c": 6.455732644151524
+   "v": 2172.5,
+   "c": 6.853915272985138
   },
   "gold": {
-   "v": 5777.890965836429,
+   "v": 5818.936281286158,
    "c": null
   },
   "silver": {
-   "v": 70.57045855916205,
+   "v": 71.8447384446745,
    "c": null
+  },
+  "asx": {
+   "v": 9195.3,
+   "c": 0.36454892490618795
   }
  },
  "news": [
-  "Remembrance turns to celebration as Hanukkah returns to Bondi Beach",
-  "Evan was 'millimetres from death' in the Bondi attack. His anger lingers",
-  "PM says it is 'in the country's interests' for him to remain as leader",
-  "Amputation or experimental surgery? A tough decision for this boy's parents",
-  "Local surfer killed in suspected shark attack on NSW south coast",
-  "How a shark bite in 1924 changed the way Australians swim in the sea",
-  "Identity revealed of Australian killed in siege at Pakistan mine",
-  "Piastri loses lead on penultimate lap as Verstappen wins season finale"
+  "Breaking: Hackers advertising data of 10.3 million Woolworths customers on dark web",
+  "Man tested for Ebola in NSW after returning from Congo",
+  "What the potential Ebola case in NSW means for Australia",
+  "About 600 investors who switched into self-managed super funds may lose it",
+  "Labor feared One Nation, but the bigger worry is on its left",
+  "Sydney's Jewish students who attend school with private guards",
+  "Firefighters say new airport's technology is 'our worst nightmare'",
+  "Eisenkot says he can form new Israeli government"
  ],
- "updated": "2026-12-06T18:07:00.625352+00:00"
+ "updated": "2026-12-07T00:32:37.438040+00:00"
 }
