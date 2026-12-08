@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.6592,
+   "v": 0.65781,
    "c": null
   },
   "btc": {
-   "v": 72210,
-   "c": -0.5975686887635844
+   "v": 72068,
+   "c": -0.46627176703810747
   },
   "eth": {
-   "v": 2195.97,
-   "c": -3.2202024382678376
+   "v": 2177.39,
+   "c": -1.1761515309245194
   },
   "gold": {
-   "v": 5734.905872269417,
+   "v": 5714.552968182302,
    "c": null
   },
   "silver": {
-   "v": 69.31659739077669,
+   "v": 68.57222906310332,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Woolworths shuts down website and rewards program after cyber attack",
-  "How to protect yourself against large-scale data breaches like the Woolworths hack ",
-  "Australia Post hack exposes data of 5 million Australians",
-  "Alleged lone wolf spy for China has Australian business past",
-  "Executive overseeing Western Sydney air traffic control to depart agency",
-  "RBA board leaves cash rate on hold in unanimous decision",
-  "Space telescope offers a new window on the universe",
-  "Driver loses bid to keep identity secret after pregnant woman's death"
+  "Woolworths to cancel, refund existing online orders as company scrambles to respond to hack",
+  "Live: AI may have played role in Woolworths cyber attack, expert says",
+  "China's politics and AI sector shaken as new links emerge in Nvidia probe",
+  "How China's spy agency turns everyday people into overseas informants",
+  "Army officer believed he had conflict of interest before taking weapons job",
+  "The 'death tourism' rule stopping some from dying when they choose",
+  "'Whole country' complicit in illegal dumping, demolition operator claims",
+  "US Justice Department indicts CEO over alleged Nvidia chip smuggling"
  ],
- "updated": "2026-12-08T10:17:02.031575+00:00"
+ "updated": "2026-12-08T22:01:49.733265+00:00"
 }
