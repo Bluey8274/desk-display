@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 72635,
-   "c": 3.4233561241298616
+   "v": 72210,
+   "c": -0.5975686887635844
   },
   "eth": {
-   "v": 2209.73,
-   "c": 1.6677918373626655
+   "v": 2195.97,
+   "c": -3.2202024382678376
   },
   "gold": {
-   "v": 5735.19401243932,
+   "v": 5734.905872269417,
    "c": null
   },
   "silver": {
-   "v": 68.90776699029126,
+   "v": 69.31659739077669,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Frightening rise in attacks on First Nations people by far-right groups",
-  "Prepare for pain if Trump's man pulls trigger on interest rates",
-  "Live: RBA expected to leave interest rates at 18-year high",
-  "Live: First stunning photos from NASA's 'next great observatory' released",
-  "Jessica Rozen lost her innocence at Bondi. She can't get it back",
-  "9yo boy killed, family in hospital after car plunged 50m off NSW cliff",
-  "Australia's mortgage borrowers under pressure in turbulent housing market",
-  "Older Australians bear the brunt as COVID cases jump 50 per cent"
+  "Woolworths shuts down website and rewards program after cyber attack",
+  "How to protect yourself against large-scale data breaches like the Woolworths hack ",
+  "Australia Post hack exposes data of 5 million Australians",
+  "Alleged lone wolf spy for China has Australian business past",
+  "Executive overseeing Western Sydney air traffic control to depart agency",
+  "RBA board leaves cash rate on hold in unanimous decision",
+  "Space telescope offers a new window on the universe",
+  "Driver loses bid to keep identity secret after pregnant woman's death"
  ],
- "updated": "2026-12-07T23:39:50.976976+00:00"
+ "updated": "2026-12-08T10:17:02.031575+00:00"
 }
