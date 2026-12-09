@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 72068,
-   "c": -0.46627176703810747
+   "v": 72380,
+   "c": 0.027793166401867516
   },
   "eth": {
-   "v": 2177.39,
-   "c": -1.1761515309245194
+   "v": 2154.16,
+   "c": -2.4861599259791807
   },
   "gold": {
-   "v": 5714.552968182302,
+   "v": 5706.237541235311,
    "c": null
   },
   "silver": {
-   "v": 68.57222906310332,
+   "v": 68.22487040330795,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Woolworths to cancel, refund existing online orders as company scrambles to respond to hack",
-  "Live: AI may have played role in Woolworths cyber attack, expert says",
-  "China's politics and AI sector shaken as new links emerge in Nvidia probe",
-  "How China's spy agency turns everyday people into overseas informants",
-  "Army officer believed he had conflict of interest before taking weapons job",
-  "The 'death tourism' rule stopping some from dying when they choose",
-  "'Whole country' complicit in illegal dumping, demolition operator claims",
-  "US Justice Department indicts CEO over alleged Nvidia chip smuggling"
+  "Live: No timeframe for restoration of Woolworths online services",
+  "People caught in AusPost cyber attack report suspicious credit card activity",
+  "Breaking: NAB races to restore services after online banking goes down",
+  "Government floats aggressive fuel efficiency targets for cars after 2030",
+  "Live: Clayton approaches debut century as back issue forces NZ paceman off",
+  "Residents told it's too late to leave as bushfire burns in Sydney's south-west",
+  "Breaking: Australian company set to be named as preferred Whyalla steelworks buyer",
+  "Lawyer 'admits he misappropriated money' in missing deposits court case"
  ],
- "updated": "2026-12-08T22:01:49.733265+00:00"
+ "updated": "2026-12-09T07:00:12.793513+00:00"
 }
