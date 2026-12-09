@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.65781,
+   "v": 0.65911,
    "c": null
   },
   "btc": {
-   "v": 72380,
-   "c": 0.027793166401867516
+   "v": 76184,
+   "c": 5.472626083369526
   },
   "eth": {
-   "v": 2154.16,
-   "c": -2.4861599259791807
+   "v": 2287.32,
+   "c": 4.859495036605494
   },
   "gold": {
-   "v": 5706.237541235311,
+   "v": 5814.78065573273,
    "c": null
   },
   "silver": {
-   "v": 68.22487040330795,
+   "v": 71.32421295383169,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: No timeframe for restoration of Woolworths online services",
-  "People caught in AusPost cyber attack report suspicious credit card activity",
-  "Breaking: NAB races to restore services after online banking goes down",
-  "Government floats aggressive fuel efficiency targets for cars after 2030",
-  "Live: Clayton approaches debut century as back issue forces NZ paceman off",
-  "Residents told it's too late to leave as bushfire burns in Sydney's south-west",
-  "Breaking: Australian company set to be named as preferred Whyalla steelworks buyer",
-  "Lawyer 'admits he misappropriated money' in missing deposits court case"
+  "Live: Woolworths, NAB investigate as cyber attacks continue",
+  "Giving it up to get almost nothing. The data bind that traps us all",
+  "Home batteries likely to be targeted over diesel breaks in budget update",
+  "Millions of borrowers exposed to 'disturbing' debt tactics as cost of living bites",
+  "Fresh fraud claims hit Albanese government's solar home battery scheme",
+  "The forgotten war now threatening to up-end the Middle East order",
+  "Live: ASX set to slip after US central bank hikes rates",
+  "Government backs down on proposed changes to home births"
  ],
- "updated": "2026-12-09T07:00:12.793513+00:00"
+ "updated": "2026-12-09T22:42:28.423688+00:00"
 }
