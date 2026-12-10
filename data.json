@@ -5,12 +5,12 @@
    "c": null
   },
   "btc": {
-   "v": 76184,
-   "c": 5.472626083369526
+   "v": 72730,
+   "c": -1.428320818340373
   },
   "eth": {
-   "v": 2287.32,
-   "c": 4.859495036605494
+   "v": 2225.96,
+   "c": 1.1328312742714668
   },
   "gold": {
    "v": 5814.78065573273,
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: Woolworths, NAB investigate as cyber attacks continue",
-  "Giving it up to get almost nothing. The data bind that traps us all",
-  "Home batteries likely to be targeted over diesel breaks in budget update",
-  "Millions of borrowers exposed to 'disturbing' debt tactics as cost of living bites",
-  "Fresh fraud claims hit Albanese government's solar home battery scheme",
-  "The forgotten war now threatening to up-end the Middle East order",
-  "Live: ASX set to slip after US central bank hikes rates",
-  "Government backs down on proposed changes to home births"
+  "Hackers demand Monash IVF pay ransom by Sunday or patient data will be released",
+  "Live: Critical vulnerability in Microsoft framework, Australia's cyber intelligence agency says  ",
+  "'Godfather' of AI issues stark warning after swathe of cyber attacks",
+  "Nvidia chief Jensen Huang cuts yearly pay to $1",
+  "Mine attack victim's harrowing final phone call to family",
+  "Albanese cannot escape gas tax pressure as Labor MP breaks ranks",
+  "The 'Australia-first' Ferrari lover set to buy ailing steelworks",
+  "Santos gas project set to go ahead after Federal Court dismisses appeal"
  ],
- "updated": "2026-12-09T22:42:28.423688+00:00"
+ "updated": "2026-12-10T11:09:16.457446+00:00"
 }
