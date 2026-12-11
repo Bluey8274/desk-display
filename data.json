@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.65911,
+   "v": 0.65844,
    "c": null
   },
   "btc": {
-   "v": 72730,
-   "c": -1.428320818340373
+   "v": 72280,
+   "c": -2.778455293992682
   },
   "eth": {
-   "v": 2225.96,
-   "c": 1.1328312742714668
+   "v": 2246.31,
+   "c": -0.19356197058933242
   },
   "gold": {
-   "v": 5814.78065573273,
+   "v": 5543.997772006561,
    "c": null
   },
   "silver": {
-   "v": 71.32421295383169,
+   "v": 64.81836006317964,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Hackers demand Monash IVF pay ransom by Sunday or patient data will be released",
-  "Live: Critical vulnerability in Microsoft framework, Australia's cyber intelligence agency says  ",
-  "'Godfather' of AI issues stark warning after swathe of cyber attacks",
-  "Nvidia chief Jensen Huang cuts yearly pay to $1",
-  "Mine attack victim's harrowing final phone call to family",
-  "Albanese cannot escape gas tax pressure as Labor MP breaks ranks",
-  "The 'Australia-first' Ferrari lover set to buy ailing steelworks",
-  "Santos gas project set to go ahead after Federal Court dismisses appeal"
+  "Live: AG's department hacked as cyber attacks hit 'every six minutes'",
+  "Motives behind cyber attacks are more than just data ",
+  "By making the mid-year budget a big deal, Jim Chalmers set himself up to fail",
+  "Thunderclap of tax downgrades heralds economic storm ahead",
+  "Live: Starc strikes instantly with second new ball to remove NZ danger man",
+  "Breaking: Jacinta Nampijinpa Price ordered to pay $500k in defamation costs",
+  "Live: GTA IV takes top gong at Game Awards as maker of Australian game calls for Xbox boycott",
+  "Former athlete's complaint against Jones 'quite improbable', trial told"
  ],
- "updated": "2026-12-10T11:09:16.457446+00:00"
+ "updated": "2026-12-11T04:37:28.927878+00:00"
 }
