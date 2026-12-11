@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.65844,
+   "v": 0.65334,
    "c": null
   },
   "btc": {
-   "v": 72280,
-   "c": -2.778455293992682
+   "v": 71495,
+   "c": -1.7457462351256108
   },
   "eth": {
-   "v": 2246.31,
-   "c": -0.19356197058933242
+   "v": 2209.06,
+   "c": -1.4570819241736208
   },
   "gold": {
-   "v": 5543.997772006561,
+   "v": 5707.3653809655,
    "c": null
   },
   "silver": {
-   "v": 64.81836006317964,
+   "v": 67.07992775583922,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: AG's department hacked as cyber attacks hit 'every six minutes'",
-  "Motives behind cyber attacks are more than just data ",
-  "By making the mid-year budget a big deal, Jim Chalmers set himself up to fail",
-  "Thunderclap of tax downgrades heralds economic storm ahead",
-  "Live: Starc strikes instantly with second new ball to remove NZ danger man",
-  "Breaking: Jacinta Nampijinpa Price ordered to pay $500k in defamation costs",
-  "Live: GTA IV takes top gong at Game Awards as maker of Australian game calls for Xbox boycott",
-  "Former athlete's complaint against Jones 'quite improbable', trial told"
+  "Ominous global warnings as AI cracks security foundations of the internet",
+  "Putin and Zelenskyy support ceasefire after Russian strikes kill 29",
+  "Israel now has a new leader, but how much will actually be different?",
+  "Eisenkot under pressure after forming coalition government",
+  "Mid-year budget shows how much our society has changed",
+  "What you need to know about the cuts to the home battery rebate",
+  "How Australia's worst terror attack changed the future of surf lifesaving",
+  "The $7 billion search for answers to Defence's drone problem"
  ],
- "updated": "2026-12-11T04:37:28.927878+00:00"
+ "updated": "2026-12-11T21:45:19.201047+00:00"
 }
