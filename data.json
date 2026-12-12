@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 71495,
-   "c": -1.7457462351256108
+   "v": 73158,
+   "c": 2.096371556080001
   },
   "eth": {
-   "v": 2209.06,
-   "c": -1.4570819241736208
+   "v": 2245.58,
+   "c": 0.6293019307937533
   },
   "gold": {
-   "v": 5707.3653809655,
+   "v": 5711.298744910766,
    "c": null
   },
   "silver": {
-   "v": 67.07992775583922,
+   "v": 67.10977592065386,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Ominous global warnings as AI cracks security foundations of the internet",
-  "Putin and Zelenskyy support ceasefire after Russian strikes kill 29",
-  "Israel now has a new leader, but how much will actually be different?",
-  "Eisenkot under pressure after forming coalition government",
-  "Mid-year budget shows how much our society has changed",
-  "What you need to know about the cuts to the home battery rebate",
-  "How Australia's worst terror attack changed the future of surf lifesaving",
-  "The $7 billion search for answers to Defence's drone problem"
+  "Woolworths hit by supply shortages as reward points return, pork deliveries slashed",
+  "Commonwealth Bank says issue with app, internet banking is 'resolved'",
+  "Europe's rigorous data laws could prove inspirational for Australia",
+  "An easy-listening Perth Test looks set for a dramatic crescendo",
+  "Korean 'corpse skin' beauty controversy ill-informed, dermatologist says",
+  "World's oldest person dies aged 117",
+  "Mass casualties feared as huge blast rips through Serbian explosives factory",
+  "The 'ticking time bomb' on Australia's doorstep"
  ],
- "updated": "2026-12-11T21:45:19.201047+00:00"
+ "updated": "2026-12-12T11:44:50.130376+00:00"
 }
