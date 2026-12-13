@@ -5,12 +5,12 @@
    "c": null
   },
   "btc": {
-   "v": 73558,
-   "c": 1.0868914174205777
+   "v": 73398,
+   "c": 0.2530163379974033
   },
   "eth": {
-   "v": 2256.08,
-   "c": 0.9258296651126782
+   "v": 2260.01,
+   "c": 0.7363682940353244
   },
   "gold": {
    "v": 5711.298744910766,
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Family fights hit-and-run loophole after boy left to die",
-  "Two people dead, three critical after Sydney music festival ",
-  "PM demands AI companies help solve hacking wave ahead of G20",
-  "What happened when a cyber attack took major UK retailer offline for weeks?",
-  "Live: Aussies survive run-out scare but lose Inglis early on day five",
-  "Mementos from Bondi embody 'hope and compassion' out of darkness",
-  "Serbian government not ruling out sabotage after deadly explosion",
-  "Japanese Princess Aiko's fans protest law barring her from throne"
+  "Live: Australia marks one-year anniversary of Bondi Beach terror attack",
+  "Albanese contemplates a political reset as new poll paints stark picture",
+  "Governor-general posts first photos of Helen Haines since alleged attack",
+  "Charging queues forecast as EV uptake collides with holiday season",
+  "'Human suffering is not a weapon': Israel's new foreign minister wants a reset",
+  "The fight to stop defamation laws silencing women",
+  "Are higher interest rates really a bad thing?",
+  "Man on the run after Melbourne crime spree"
  ],
- "updated": "2026-12-13T04:02:38.226082+00:00"
+ "updated": "2026-12-13T19:23:51.377707+00:00"
 }
