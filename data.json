@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 73398,
-   "c": 0.2530163379974033
+   "v": 72125,
+   "c": -2.942979952366051
   },
   "eth": {
-   "v": 2260.01,
-   "c": 0.7363682940353244
+   "v": 2263.76,
+   "c": -0.7801886825784181
   },
   "gold": {
-   "v": 5711.298744910766,
+   "v": 5651.728043591392,
    "c": null
   },
   "silver": {
-   "v": 67.10977592065386,
+   "v": 65.45979428781338,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: Australia marks one-year anniversary of Bondi Beach terror attack",
-  "Albanese contemplates a political reset as new poll paints stark picture",
-  "Governor-general posts first photos of Helen Haines since alleged attack",
-  "Charging queues forecast as EV uptake collides with holiday season",
-  "'Human suffering is not a weapon': Israel's new foreign minister wants a reset",
-  "The fight to stop defamation laws silencing women",
-  "Are higher interest rates really a bad thing?",
-  "Man on the run after Melbourne crime spree"
+  "Live: Bondi Beach crowds fall silent to honour terror victims",
+  "Woolworths shares tumble as financial fallout of cyber attack mounts",
+  "Meta investigates after global outage takes down Facebook and Instagram",
+  "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+  "Australian man died in Bali after drug-fuelled party, inquest hears",
+  "Small, practical ways to reduce your data breach exposure",
+  "One Nation candidate refused recount in seat of Melton",
+  "Mother of teen who died of drug overdose 'devastated' over festival fatalities"
  ],
- "updated": "2026-12-13T19:23:51.377707+00:00"
+ "updated": "2026-12-14T08:41:45.007454+00:00"
 }
