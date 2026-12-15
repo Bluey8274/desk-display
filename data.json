@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.65334,
+   "v": 0.6485,
    "c": null
   },
   "btc": {
-   "v": 72125,
-   "c": -2.942979952366051
+   "v": 68702,
+   "c": -5.883504237150061
   },
   "eth": {
-   "v": 2263.76,
-   "c": -0.7801886825784181
+   "v": 2127.97,
+   "c": -6.620612235327729
   },
   "gold": {
-   "v": 5651.728043591392,
+   "v": 5696.067697764071,
    "c": null
   },
   "silver": {
-   "v": 65.45979428781338,
+   "v": 65.8280632228219,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: Bondi Beach crowds fall silent to honour terror victims",
-  "Woolworths shares tumble as financial fallout of cyber attack mounts",
-  "Meta investigates after global outage takes down Facebook and Instagram",
-  "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
-  "Australian man died in Bali after drug-fuelled party, inquest hears",
-  "Small, practical ways to reduce your data breach exposure",
-  "One Nation candidate refused recount in seat of Melton",
-  "Mother of teen who died of drug overdose 'devastated' over festival fatalities"
+  "Woolworths cut staff shifts and stock chaos a week on from hack",
+  "Victorian election results show Labor perilously close to winning no seats",
+  "Judge dismisses classified leak case against ex-FBI director James Comey",
+  "David Warner criticises 'narrative' as he reveals personal toll of Sandpaper saga",
+  "Putin denies Ukraine war an invasion on call to G20 summit",
+  "In debt, nowhere to live and now out of work, thanks to AI",
+  "TAFE NSW latest cyber security victim with information accessed",
+  "Alan Jones trial shown 'sexually suggestive' texts sent by accuser"
  ],
- "updated": "2026-12-14T08:41:45.007454+00:00"
+ "updated": "2026-12-15T06:17:52.001857+00:00"
 }
