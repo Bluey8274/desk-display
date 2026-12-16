@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.6442,
+   "v": 0.64008,
    "c": null
   },
   "btc": {
-   "v": 68340,
-   "c": -3.781581013443458
+   "v": 68907,
+   "c": -1.778095716824686
   },
   "eth": {
-   "v": 2137.62,
-   "c": -1.4228510340845812
+   "v": 2116.06,
+   "c": -2.704713575523969
   },
   "gold": {
-   "v": 5660.850622477492,
+   "v": 5715.395042807149,
    "c": null
   },
   "silver": {
-   "v": 65.47966314809065,
+   "v": 66.23625171853519,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Woolworths says it has emergency court order as stolen data allegedly shared online",
+  "Inside the briefing given to Woolworths staff as the supermarket deals with cyber attack fallout",
+  "Right-wing content creators gathered in a pro-One Nation chat. Then it melted down",
+  "We have to change how we think about elections in Australia",
+  "The ordinary men and women who spoke up to combat hate",
+  "Trump's embrace of Russia at G20 was not welcomed by Europe",
+  "US, Saudi interests circling major Australian gas producer sparks concern",
   " Australian influencer Lily Jay has left a trail of deceit across the world",
-  "Christmas Day weather forecast for each Australian city",
-  "Australian joins Indian coalmine disaster rescue operation",
-  "The superannuation funds spending the most on marketing",
-  "Josh Hazlewood joins Pat Cummins, ruled out of second Test against New Zealand",
-  "As Trump disrupts the world order, China sees its chance",
-  "Anthony Albanese's use of Temper Trap song labelled 'tone deaf'"
+  "Country boy with perfect ATAR says 'you don't need boarding school'  "
  ],
- "updated": "2026-12-16T14:02:04.040242+00:00"
+ "updated": "2026-12-16T22:16:33.384886+00:00"
 }
