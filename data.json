@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.64008,
+   "v": 0.64404,
    "c": null
   },
   "btc": {
-   "v": 69936,
-   "c": 2.427655312075005
+   "v": 70659,
+   "c": 5.366209472616658
   },
   "eth": {
-   "v": 2188.12,
-   "c": 2.9027276655458087
+   "v": 2276.75,
+   "c": 10.750626786753784
   },
   "gold": {
-   "v": 5744.531872578428,
+   "v": 5707.409553754425,
    "c": null
   },
   "silver": {
-   "v": 67.56733689538808,
+   "v": 67.13869014346935,
    "c": null
   },
   "asx": {
@@ -27,13 +27,13 @@
  },
  "news": [
   "The shockingly cheap scam machine fuelled by Australian data",
+  "Trump refuses to back down over Epstein bill as Congress mounts rare challenge",
   "Yotpo data breach hits Australian major retailers. Here's what you should know",
-  "More bad news for retail workers with further David Jones stores to close",
   "Carey's keeping elevates Australia when its bowling couldn't in Adelaide",
+  "More bad news for retail workers with further David Jones stores to close",
   "Mitch Marsh and others facing lifetime ban from IPL",
-  "Trump vetoes legislation requiring release of Epstein files",
-  "Breaking: Philippines Senate convicts vice-president over unexplained wealth",
+  "Philippines Senate convicts vice-president over unexplained wealth",
   "Deja vu as Albanese limps towards the end of the year"
  ],
- "updated": "2026-12-17T09:23:49.128524+00:00"
+ "updated": "2026-12-17T15:58:27.680559+00:00"
 }
