@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 71399,
-   "c": 4.327215789149954
+   "v": 69234,
+   "c": 0.6025039284165322
   },
   "eth": {
-   "v": 2313.31,
-   "c": 9.410092384646408
+   "v": 2220.57,
+   "c": 4.685888904291642
   },
   "gold": {
-   "v": 5756.3195593441405,
+   "v": 5739.255417365382,
    "c": null
   },
   "silver": {
-   "v": 67.74035618905658,
+   "v": 67.25358518104467,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
+  "Live: Royal commission into antisemitism final report makes 74 recommendations ",
   "Australia's first known AI-assisted hack hit Coles harder than reported",
+  "Live: Coles says 'shop early', US markets soar",
   "US Congress overrides Trump veto of Epstein bill in bipartisan rebuke",
-  "Republicans chastise Trump's commerce secretary over Nvidia scandal",
-  "Burnham unveils plan to abolish unelected House of Lords",
-  "What will and won\u2019t be in the antisemitism royal commission\u2019s final report",
-  "The 'demoralising' reality of Australia's competitive jobs market",
-  "Not even AI can tell us what 2027 will hold for Albanese, Taylor and Hanson",
-  "Dead Australian's family have lost faith in UK police, inquest hears"
+  "UK PM announces plans to scrap centuries-old House of Lords",
+  "Dead Australian's family have lost faith in UK police, inquest hears",
+  "Researchers plant microphones on seabirds and find fleet of untracked ships",
+  "The 'demoralising' reality of Australia's competitive jobs market"
  ],
- "updated": "2026-12-17T20:28:33.641590+00:00"
+ "updated": "2026-12-17T23:48:38.152534+00:00"
 }
