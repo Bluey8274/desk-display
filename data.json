@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 69234,
-   "c": 0.6025039284165322
+   "v": 69170,
+   "c": -1.569240155833294
   },
   "eth": {
-   "v": 2220.57,
-   "c": 4.685888904291642
+   "v": 2209.25,
+   "c": 1.3879212354974657
   },
   "gold": {
-   "v": 5739.255417365382,
+   "v": 5703.4811812930875,
    "c": null
   },
   "silver": {
-   "v": 67.25358518104467,
+   "v": 66.37864107819391,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: Royal commission into antisemitism final report makes 74 recommendations ",
-  "Australia's first known AI-assisted hack hit Coles harder than reported",
+  "Live: WA premier urges nationwide gun reform push in wake of Bondi attack",
+  "Antisemitism report just the starting point, Jewish leaders say",
+  "Armed response police couldn't have prevented deaths, report finds",
   "Live: Coles says 'shop early', US markets soar",
-  "US Congress overrides Trump veto of Epstein bill in bipartisan rebuke",
-  "UK PM announces plans to scrap centuries-old House of Lords",
-  "Dead Australian's family have lost faith in UK police, inquest hears",
-  "Researchers plant microphones on seabirds and find fleet of untracked ships",
-  "The 'demoralising' reality of Australia's competitive jobs market"
+  "New Victorian MP accused of grooming teenager",
+  "Live: NZ tailenders frustrate Aussie bowlers after Steve Smith's screamer",
+  "King Charles makes rare intervention over UK PM's House of Lords plan",
+  "US Congress overrides Trump veto of Epstein bill in bipartisan rebuke"
  ],
- "updated": "2026-12-17T23:48:38.152534+00:00"
+ "updated": "2026-12-18T04:30:43.442687+00:00"
 }
