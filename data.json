@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 69170,
-   "c": -1.569240155833294
+   "v": 68946,
+   "c": -2.5017402982974626
   },
   "eth": {
-   "v": 2209.25,
-   "c": 1.3879212354974657
+   "v": 2225.23,
+   "c": 0.41886857642887765
   },
   "gold": {
-   "v": 5703.4811812930875,
+   "v": 5663.825197192721,
    "c": null
   },
   "silver": {
-   "v": 66.37864107819391,
+   "v": 66.13020930376996,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: WA premier urges nationwide gun reform push in wake of Bondi attack",
-  "Antisemitism report just the starting point, Jewish leaders say",
-  "Armed response police couldn't have prevented deaths, report finds",
-  "Live: Coles says 'shop early', US markets soar",
-  "New Victorian MP accused of grooming teenager",
-  "Live: NZ tailenders frustrate Aussie bowlers after Steve Smith's screamer",
-  "King Charles makes rare intervention over UK PM's House of Lords plan",
-  "US Congress overrides Trump veto of Epstein bill in bipartisan rebuke"
+  "Albanese defends ASIO funding boost as Coalition rejects key finding of Bondi royal commission",
+  "Nearly 5,000 people affected by AMP Bank cyber attack",
+  "Helen Haines describes recovery as 'toughest battle of my life'",
+  "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
+  "Europeans reject 'final bid' to send Australian astronaut into space",
+  "Newly elected Victorian MP denies allegation of grooming teenager",
+  "Elizabeth Holmes files motion to be released from prison",
+  "Teen accused of street racing over crash that killed pregnant woman"
  ],
- "updated": "2026-12-18T04:30:43.442687+00:00"
+ "updated": "2026-12-18T10:58:45.556235+00:00"
 }
