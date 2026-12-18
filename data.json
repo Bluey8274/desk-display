@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 70265,
-   "c": -0.9381158275365273
+   "v": 70469,
+   "c": -1.313876663745882
   },
   "eth": {
-   "v": 2305.37,
-   "c": 0.9460854357114581
+   "v": 2311.64,
+   "c": 0.22049090182302694
   },
   "gold": {
-   "v": 5667.303228060369,
-   "c": null
+   "v": 5699.956524439476,
+   "c": -1.702996197535687
   },
   "silver": {
-   "v": 66.20706633128378,
+   "v": 66.37087603254457,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Albanese defends ASIO funding boost as Coalition rejects key finding of Bondi royal commission",
-  "Nearly 5,000 people affected by AMP Bank cyber attack",
-  "Helen Haines describes recovery as 'toughest battle of my life'",
-  "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
-  "Europeans reject 'final bid' to send Australian astronaut into space",
-  "Newly elected Victorian MP denies allegation of grooming teenager",
-  "Ukraine targets Crimean bridge, one week before Christmas ceasefire",
-  "Elizabeth Holmes files motion to be released from prison"
+  "Fears AI will crack encryption prompts urgent warning from Microsoft",
+  "A decade-old book is horrifyingly prescient about our global outlook",
+  "Severe heatwave brewing for southern Australia before Christmas",
+  "Bondi inquiry's 'mystifying' intelligence verdict sparks backlash",
+  "As Australia reckons with antisemitism, the political fallout continues",
+  "Chef Shannon Bennett on haters, elitism and $10 coffees",
+  "Judge deliberates Alan Jones ruling as 82-day trial concludes",
+  "Family shocked after regional Victorian hospital sent baby home with skull fracture"
  ],
- "updated": "2026-12-18T16:41:45.624468+00:00"
+ "updated": "2026-12-18T20:58:03.420327+00:00"
 }
