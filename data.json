@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.64404,
+   "v": 0.64685,
    "c": null
   },
   "btc": {
-   "v": 70469,
-   "c": -1.313876663745882
+   "v": 70876,
+   "c": 0.988434449193661
   },
   "eth": {
-   "v": 2311.64,
-   "c": 0.22049090182302694
+   "v": 2355.5,
+   "c": 4.411434332329723
   },
   "gold": {
-   "v": 5699.956524439476,
-   "c": -1.702996197535687
+   "v": 5654.711293190075,
+   "c": null
   },
   "silver": {
-   "v": 66.37087603254457,
+   "v": 66.33145551518899,
    "c": null
   },
   "asx": {
@@ -28,12 +28,12 @@
  "news": [
   "Fears AI will crack encryption prompts urgent warning from Microsoft",
   "A decade-old book is horrifyingly prescient about our global outlook",
-  "Severe heatwave brewing for southern Australia before Christmas",
+  "Luigi Mangione jailed for 35 years for stalking CEO before killing",
   "Bondi inquiry's 'mystifying' intelligence verdict sparks backlash",
-  "As Australia reckons with antisemitism, the political fallout continues",
-  "Chef Shannon Bennett on haters, elitism and $10 coffees",
-  "Judge deliberates Alan Jones ruling as 82-day trial concludes",
-  "Family shocked after regional Victorian hospital sent baby home with skull fracture"
+  "Gun control row rumbles on despite royal commission vindicating PM's stance",
+  "What Texans can tell us about the data centre boom coming to country Australia",
+  "'Unbearable' illness doubted for decades has new data to back its case",
+  "Bendigo obstetrician suspended amid health regulator investigation"
  ],
- "updated": "2026-12-18T20:58:03.420327+00:00"
+ "updated": "2026-12-19T00:16:59.551370+00:00"
 }
