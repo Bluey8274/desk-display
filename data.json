@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.64685,
+   "v": 0.64824,
    "c": null
   },
   "btc": {
-   "v": 70322,
-   "c": -2.470172202007006
+   "v": 68952,
+   "c": -4.655822414131177
   },
   "eth": {
-   "v": 2324.66,
-   "c": -3.1196879395827883
+   "v": 2277.7,
+   "c": -4.701568748618927
   },
   "gold": {
-   "v": 5633.918294813326,
+   "v": 5582.932367641613,
    "c": null
   },
   "silver": {
-   "v": 66.01684934683466,
+   "v": 64.92580217203505,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
+  "Swans players Heeney and Warner move towards defamation claim",
   "Liberal minister defends vow to revoke Treaty as thousands rally in Victoria",
   "Worst bushfire conditions since Black Summer expected in parts of SA",
+  "British woman hailed 'hero' as 'chemical rapist' ex-husband jailed for life",
+  "China vows 'resolute measures' if US tightens AI chip export laws",
+  "OpenAI shuts down experiment after agents stage wedding and create 'daughter'",
   "William Tyrrell is dead, coroner finds after 12-year mystery",
-  "Live: New Zealand claims famous win after dramatic Australian collapse",
-  "Mum of schoolies bashing victim shares 'heartbreaking' update",
-  "How to lock down your money in preparation for a cyber attack",
-  "Consumer groups 'blindsided' by government decision to delay scam obligations",
-  "Witness '99 per cent sure' she heard antisemitic remark, court told"
+  "Snap election on cards in Malaysia as several ministers quit government"
  ],
- "updated": "2026-12-21T08:33:50.156760+00:00"
+ "updated": "2026-12-21T18:43:26.521445+00:00"
 }
