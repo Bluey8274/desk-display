@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 69872,
-   "c": 0.7349318527638729
+   "v": 72920,
+   "c": 5.474781746896787
   },
   "eth": {
-   "v": 2265.11,
-   "c": -0.5070590674349418
+   "v": 2354.48,
+   "c": 3.6300276198508903
   },
   "gold": {
-   "v": 5558.08029344295,
+   "v": 5541.745614521269,
    "c": null
   },
   "silver": {
-   "v": 64.10096839252998,
+   "v": 63.81999137838128,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Three capital cities peak near 40C but rain could dampen Christmas Day in parts of Australia",
-  "More sellers walk away without a profit amid Australia's housing downturn",
-  "Australians urged to buy only what they need after wave of cyber attacks",
-  "Last-minute meeting for Israel's new leader and Donald Trump",
-  "Sixth man jailed over sexual abuse of British woman Joanne Young",
-  "Greens leader defends 'malicious and wrong' social media post",
-  "Cummins confident he will be 'good to go' in Boxing Day Test",
-  "Greenwich not giving up after tribunal quashes Latham vilification decision"
+  "'Kill the customers': How a scammer turned undercover informant",
+  "As rogue AI agents plan a wedding, world leaders plan for more disruption",
+  "Australians risk disease and death due to cooling costs in extreme heat",
+  "Let's stop the hyperbole about falling property prices",
+  "Every federal MP to receive duress alarm and home security",
+  "Independent grocers welcome Christmas rush amid Woolworths cyber attack",
+  "Structures lost as bushfire bears down on Launceston",
+  "Antisemitism envoy backs review into ABC, SBS after royal commission"
  ],
- "updated": "2026-12-22T15:38:53.552211+00:00"
+ "updated": "2026-12-22T21:16:02.752348+00:00"
 }
