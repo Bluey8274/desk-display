@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.64953,
+   "v": 0.64963,
    "c": null
   },
   "btc": {
-   "v": 72817,
-   "c": 4.802880553613759
+   "v": 71807,
+   "c": 2.719494765226745
   },
   "eth": {
-   "v": 2343.43,
-   "c": 4.453479690136174
+   "v": 2308.18,
+   "c": 1.9015884766490103
   },
   "gold": {
-   "v": 5547.749806783366,
+   "v": 5514.631360928528,
    "c": null
   },
   "silver": {
-   "v": 63.55749695933983,
+   "v": 63.20674999615165,
    "c": null
   },
   "asx": {
@@ -28,12 +28,12 @@
  "news": [
   "Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96",
   "Coles trumpets sales boost as losses mount for Woolworths  ",
-  "ASIC goes offline over Christmas to avoid risk of cyber attack ",
+  "Retail faces double-edged sword as landscape changes ahead of Boxing Day sales",
   "Victorian couple return to home destroyed by fire in Victoria's west",
   "What you need to know about MERS virus detected in China",
-  "Airbnb, Sportsbet donated to Victorian Labor ahead of disastrous election",
-  "Police investigating after suspected human remains found on Qld riverbank",
-  "Man dead after violent rampage in outback town leaves police injured"
+  "ASIC goes offline over Christmas to avoid risk of cyber attack ",
+  "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire",
+  "Airbnb, Sportsbet donated to Victorian Labor ahead of disastrous election"
  ],
- "updated": "2026-12-23T08:28:55.203404+00:00"
+ "updated": "2026-12-23T15:57:45.230563+00:00"
 }
