@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 72356,
-   "c": -0.16292211742996124
+   "v": 73714,
+   "c": 1.1676477506606486
   },
   "eth": {
-   "v": 2348.63,
-   "c": 0.5845979142039149
+   "v": 2398.06,
+   "c": 2.292978412113019
   },
   "gold": {
-   "v": 5571.694716992749,
+   "v": 5621.707785970475,
    "c": null
   },
   "silver": {
-   "v": 64.4582316087619,
+   "v": 65.61196527253975,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
+  "A tale of two Christmas messages as Albanese and Taylor strike very different notes",
+  "Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast",
+  "New COVID variant 'a little more transmissable'",
+  "Supr\u00e9 customers' card details stolen by hackers in six-week skimming attack",
+  "At least 50 Qantas domestic flights cancelled on Christmas Eve",
   "AI chatbot children's toy pulled from sale after inappropriate behaviour",
-  "Australians told to carry cash, avoid public wi-fi in new travel warnings",
-  "Airline expected to launch new 'value-based' domestic flights in 2027",
   "Ukraine changed its war tactics and battlefield data shows it's working",
-  "A leaked G20 note shows China's true position on Taiwan",
-  "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
-  "Adults, children missing in 'treacherous' waters off Tasmania's east coast",
-  "Breaking: Victorian Coalition's adult crime, adult time laws pass parliament"
+  "A leaked G20 note shows China's true position on Taiwan"
  ],
- "updated": "2026-12-24T01:43:28.070903+00:00"
+ "updated": "2026-12-24T08:27:57.600393+00:00"
 }
