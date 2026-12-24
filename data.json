@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 72109,
-   "c": -0.8810590021757831
+   "v": 72356,
+   "c": -0.16292211742996124
   },
   "eth": {
-   "v": 2325.35,
-   "c": -1.1642307182367564
+   "v": 2348.63,
+   "c": 0.5845979142039149
   },
   "gold": {
-   "v": 5575.373569570371,
+   "v": 5571.694716992749,
    "c": null
   },
   "silver": {
-   "v": 64.69067315240983,
+   "v": 64.4582316087619,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Renters' data a potential goldmine for hackers as cybersecurity breaches grow",
-  "Retail faces double-edged sword ahead of Boxing Day sales",
-  "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
+  "AI chatbot children's toy pulled from sale after inappropriate behaviour",
+  "Australians told to carry cash, avoid public wi-fi in new travel warnings",
+  "Airline expected to launch new 'value-based' domestic flights in 2027",
   "Ukraine changed its war tactics and battlefield data shows it's working",
   "A leaked G20 note shows China's true position on Taiwan",
-  "Sidra left Gaza for a prosthetic arm. Then its batteries were taken away",
-  "The bushfire that refuses to be extinguished just came back to life",
-  "Adults, children missing in 'treacherous' waters off Tasmania's east coast"
+  "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
+  "Adults, children missing in 'treacherous' waters off Tasmania's east coast",
+  "Breaking: Victorian Coalition's adult crime, adult time laws pass parliament"
  ],
- "updated": "2026-12-23T21:14:03.757033+00:00"
+ "updated": "2026-12-24T01:43:28.070903+00:00"
 }
