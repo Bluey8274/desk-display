@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.64963,
+   "v": 0.65166,
    "c": null
   },
   "btc": {
-   "v": 73714,
-   "c": 1.1676477506606486
+   "v": 75386,
+   "c": 5.289282964402013
   },
   "eth": {
-   "v": 2398.06,
-   "c": 2.292978412113019
+   "v": 2413.64,
+   "c": 4.591569268497277
   },
   "gold": {
-   "v": 5621.707785970475,
+   "v": 5582.32825246294,
    "c": null
   },
   "silver": {
-   "v": 65.61196527253975,
+   "v": 65.30552588773286,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "A tale of two Christmas messages as Albanese and Taylor strike very different notes",
+  "Mass credit card skimming attack hits Australian fashion brand Supr\u00e9",
   "Adults missing, three children found dead after 'absolute tragedy' off Tasmanian coast",
   "New COVID variant 'a little more transmissable'",
-  "Supr\u00e9 customers' card details stolen by hackers in six-week skimming attack",
+  "A tale of two Christmas messages as Albanese and Taylor strike very different notes",
+  "Man killed and daughter rescued after kayak flips on Central Coast",
   "At least 50 Qantas domestic flights cancelled on Christmas Eve",
   "AI chatbot children's toy pulled from sale after inappropriate behaviour",
-  "Ukraine changed its war tactics and battlefield data shows it's working",
-  "A leaked G20 note shows China's true position on Taiwan"
+  "Suicide bomber kills at least 27, injures dozens at Pakistan funeral"
  ],
- "updated": "2026-12-24T08:27:57.600393+00:00"
+ "updated": "2026-12-24T15:52:43.505289+00:00"
 }
