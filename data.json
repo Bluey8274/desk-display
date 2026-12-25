@@ -5,19 +5,19 @@
    "c": null
   },
   "btc": {
-   "v": 75698,
-   "c": 4.577940760218011
+   "v": 76441,
+   "c": 3.6079179612845325
   },
   "eth": {
-   "v": 2397.6,
-   "c": 2.014711868707379
+   "v": 2431.34,
+   "c": 1.0679302910082127
   },
   "gold": {
-   "v": 5581.115903999018,
+   "v": 5582.8194119632935,
    "c": null
   },
   "silver": {
-   "v": 65.40527575729675,
+   "v": 65.60169413497836,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
+  "Five appliance brands caught up in online credit card skimming attack",
   "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
-  "Breaking: Two more bodies found after boating accident off Tasmania's coast",
+  "Five dead in Tasmanian boat accident as two more bodies found",
+  "Power outages, flood rescues in wild Christmas Day weather for NSW",
+  "Man drowns at Phillip Island in Christmas Day tragedy",
   "Supr\u00e9 reveals 32,000 credit card details may have been stolen by hackers",
-  "NSW pummelled by wild weather on Christmas Day",
-  "Why young Australians are drinking less",
-  "Delays, cancellations and near-misses highlight pressures on air traffic controllers",
-  "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-  "The Coalition wanted to pass six bills before Christmas. It managed three "
+  "The US is tightening its grip on AI chips. Here's what it means",
+  "Why young Australians are drinking less"
  ],
- "updated": "2026-12-25T01:36:17.345160+00:00"
+ "updated": "2026-12-25T08:43:36.340022+00:00"
 }
