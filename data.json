@@ -5,12 +5,12 @@
    "c": null
   },
   "btc": {
-   "v": 75820,
-   "c": -0.8682155330053806
+   "v": 75857,
+   "c": 2.040310769656362
   },
   "eth": {
-   "v": 2417.54,
-   "c": -0.6786352378412567
+   "v": 2416.5,
+   "c": 1.943069801417296
   },
   "gold": {
    "v": 5581.115903999018,
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Five appliance brands caught up in online credit card skimming attack",
+  "Australia's housing crisis pushes would-be home owners overseas",
+  "Electrolux e-commerce sites latest to be hacked by card-skimmers",
   "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
-  "Five dead in Tasmanian boat accident as two more bodies found",
-  "Power outages, flood rescues in wild weather for NSW",
-  "Man drowns at Phillip Island in Christmas Day tragedy",
-  "Outback WA town evacuated as bushfire rips through farmland",
-  "Supr\u00e9 reveals 32,000 credit card details may have been stolen by hackers",
-  "The US is tightening its grip on AI chips. Here's what it means"
+  "The Sydney Hobart Yacht Race explained",
+  "Retailers look to Boxing Day sales for billion dollar boom after tough year",
+  "Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman",
+  "Rare rainforest restored thanks to half a century of pulling weeds",
+  "King warns of 'great harm' of new technology"
  ],
- "updated": "2026-12-25T16:20:08.622644+00:00"
+ "updated": "2026-12-25T21:27:41.794277+00:00"
 }
