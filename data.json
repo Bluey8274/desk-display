@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.65166,
-   "c": null
+   "v": 0.6513,
+   "c": 0.15170577122902854
   },
   "btc": {
-   "v": 74146,
-   "c": -2.746404821405315
+   "v": 74489,
+   "c": -3.1868970809074444
   },
   "eth": {
-   "v": 2367.16,
-   "c": -3.253726530437379
+   "v": 2375.61,
+   "c": -3.6350887318796015
   },
   "gold": {
-   "v": 5527.1308028726635,
+   "v": 5511.162171042531,
    "c": null
   },
   "silver": {
-   "v": 64.06485130282663,
+   "v": 64.21234300629511,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: US launches 'precision strike' against Cuba, Trump says",
-  "Breaking: Two dead after jetski hits swimmers at Melbourne beach",
-  "Live: Tribeca Loyal takes out Line Honours in Sydney Hobart race",
-  "Australia's fast bowlers go searching for trademark magic, but come up empty",
-  "The card or cash dilemma in the cyber attack world",
-  "Ousted Bangladesh PM says she was turned back from border crossing",
-  "Scale of Bunnings cyber attack will take a long time to understand, expert warns",
-  "David Jones shoppers snap up bargains as several stores open for last time"
+  "Live: US 'not finished' in Cuba, says Trump, as UN condemns strikes",
+  "The US and Cuba's fraught diplomacy stretches back more than a century ",
+  "Two dead, two injured after jet ski hits swimmers at Melbourne beach",
+  "Victorian bushfire survivors say early preparation key to leaving safely",
+  "Remembering the public figures and celebrities who died in 2026",
+  "The invisible threat targeting Britain's critical infrastructure",
+  "Buying a second-hand electric vehicle? Here's what to look for",
+  "Man missing after boat capsizes in Murray River, New South Wales"
  ],
- "updated": "2026-12-28T08:47:03.195608+00:00"
+ "updated": "2026-12-28T19:52:15.396151+00:00"
 }
