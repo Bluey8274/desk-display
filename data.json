@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.6513,
-   "c": 0.15170577122902854
+   "v": 0.65009,
+   "c": null
   },
   "btc": {
-   "v": 74489,
-   "c": -3.1868970809074444
+   "v": 75073,
+   "c": 0.6211713413427977
   },
   "eth": {
-   "v": 2375.61,
-   "c": -3.6350887318796015
+   "v": 2413.98,
+   "c": 0.7220814577350474
   },
   "gold": {
-   "v": 5511.162171042531,
+   "v": 5551.954375548002,
    "c": null
   },
   "silver": {
-   "v": 64.21234300629511,
+   "v": 65.03099724653511,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: US 'not finished' in Cuba, says Trump, as UN condemns strikes",
-  "The US and Cuba's fraught diplomacy stretches back more than a century ",
-  "Two dead, two injured after jet ski hits swimmers at Melbourne beach",
-  "Victorian bushfire survivors say early preparation key to leaving safely",
-  "Remembering the public figures and celebrities who died in 2026",
-  "The invisible threat targeting Britain's critical infrastructure",
-  "Buying a second-hand electric vehicle? Here's what to look for",
-  "Man missing after boat capsizes in Murray River, New South Wales"
+  "Live: Trump tells Cuba retaliation would be 'foolish', Albanese calls for diplomacy",
+  "Trump's Cuba strikes give autocrats a playbook to act against neighbours",
+  "Live: Victoria and South Australia brace for catastrophic fire danger",
+  "Live: Phillips spills sitter after lunch as Head cops awful bounce",
+  "Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary",
+  "Body found in Murray River amid search for AFL star Jarman Impey",
+  "Police blame 'antisocial jet ski behaviour' for deaths as victim remembered",
+  "More used EVs are for sale. But are they a good buy?"
  ],
- "updated": "2026-12-28T19:52:15.396151+00:00"
+ "updated": "2026-12-29T02:50:13.522452+00:00"
 }
