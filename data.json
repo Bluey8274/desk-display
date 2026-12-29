@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.65009,
+   "v": 0.65072,
    "c": null
   },
   "btc": {
-   "v": 74390,
-   "c": 0.17164414848581006
+   "v": 73586,
+   "c": -1.349126399821405
   },
   "eth": {
-   "v": 2387.07,
-   "c": 1.0384957223022873
+   "v": 2354.81,
+   "c": -0.6750155847424866
   },
   "gold": {
-   "v": 5526.25030226584,
+   "v": 5453.759093004672,
    "c": null
   },
   "silver": {
-   "v": 65.27865372486886,
+   "v": 63.32908009589379,
    "c": null
   },
   "asx": {
@@ -33,7 +33,7 @@
   "Experts say US photos of Cuba weapons looked like a 'garage experiment'",
   "Trump's actions show rules-based order replaced by law of the jungle",
   "'Loved by everyone': Jarman Impey to be remembered as one of the best",
-  "Facial recognition paused in ACT Woolworths stores after cyber attacks"
+  "Taipei alarmed after Trump describes Taiwan as part of China"
  ],
- "updated": "2026-12-29T10:34:30.726554+00:00"
+ "updated": "2026-12-29T18:38:07.073399+00:00"
 }
