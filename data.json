@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.65072,
+   "v": 0.64734,
    "c": null
   },
   "btc": {
-   "v": 74888,
-   "c": -0.261991952698279
+   "v": 75424,
+   "c": 2.3341910540235022
   },
   "eth": {
-   "v": 2418.97,
-   "c": 0.295152288957199
+   "v": 2440.93,
+   "c": 3.3457940465682756
   },
   "gold": {
-   "v": 5483.064822043276,
+   "v": 5481.46278153675,
    "c": null
   },
   "silver": {
-   "v": 63.87847461273666,
+   "v": 63.49445577285506,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Live: Boxing Day Test ends in a draw as rain washes out thrilling finale",
+  "Google's now-stolen AI code could cause 'harm at a severe scale', report warned",
   "Man who allegedly lit fire on total fire ban day likely to face jail time",
   "Christmas Eve cocaine haul worth $60 million, police say",
-  "Police condemn antisemitic graffiti sprayed in Newcastle's CBD",
-  "Swimmer dies after being pulled from water at Sydney beach",
-  "'We broke a lot of stuff': Ordeal ends with Sydney Hobart triumph",
-  "Prosecutor casts doubt on Elizabeth Holmes's fraud appeal",
-  "Sophisticated hacking tool found on Grazia website"
+  "Meta AI chief apologises for calling humans 'stupid' and using ableist slur",
+  "Premier Jess Wilson wants to crack down on jet skis. But what are the rules?",
+  "Denied the epic finish, Australia and NZ leave MCG with contrasting emotions",
+  "US says it grounded flight of holidaying Iranian soldiers in Thailand",
+  "Russian strikes plunge parts of Ukraine into darkness before New Year truce"
  ],
- "updated": "2026-12-30T07:01:38.409430+00:00"
+ "updated": "2026-12-30T15:28:19.096345+00:00"
 }
