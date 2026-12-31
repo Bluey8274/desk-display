@@ -1,23 +1,23 @@
 {
  "m": {
   "audusd": {
-   "v": 0.64734,
+   "v": 0.64819,
    "c": null
   },
   "btc": {
-   "v": 78347,
-   "c": 4.426987801446204
+   "v": 75918,
+   "c": 1.200070182540372
   },
   "eth": {
-   "v": 2516.88,
-   "c": 3.668446097132516
+   "v": 2443.2,
+   "c": 1.0661278902917188
   },
   "gold": {
-   "v": 5512.080114005005,
+   "v": 5511.331388944599,
    "c": null
   },
   "silver": {
-   "v": 65.16127382828189,
+   "v": 65.20772921519925,
    "c": null
   },
   "asx": {
@@ -26,14 +26,14 @@
   }
  },
  "news": [
-  "Revellers flock to secure prime New Year's Eve fireworks spots",
+  "How Australia celebrated New Year's Eve and welcomed 2027",
   "Prime minister urges Australians to face 2027 challenges 'united'",
-  "US bans Chinese cars until at least 2042",
+  "At least 65 feared dead after avalanche hits Indian Kashmir valley",
   "CommSec customers have passport details stolen in third-party hack",
-  "Epstein report exposes 'societal failures' for not investigating abuse",
-  "Child abuse victim-survivors 'appalled' after religious group granted $6m",
-  "Tributes for revered restaurateur who gave SA a taste of Vietnam",
-  "End of half-price fares drives 18,000 Victorians to purchase annual myki"
+  "The 2006 super 'surprise' that shocked the finance minister",
+  "Howard cabinet minister Minchin questions 9/11 Pentagon terror attack",
+  "US bans Chinese cars until at least 2042",
+  "Epstein report exposes 'societal failures' for not investigating abuse"
  ],
- "updated": "2026-12-31T09:44:56.127004+00:00"
+ "updated": "2026-12-31T17:44:54.749758+00:00"
 }
